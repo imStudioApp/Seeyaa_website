@@ -1,6 +1,6 @@
 ## Magic UI
 
-The Blur Fade and Border Beam effects in `app/globals.css` are adapted from [Magic UI](https://github.com/magicuidesign/magicui).
+The Blur Fade effect in `app/globals.css` is adapted from [Magic UI](https://github.com/magicuidesign/magicui).
 
 MIT License
 
