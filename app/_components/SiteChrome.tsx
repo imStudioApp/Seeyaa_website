@@ -20,7 +20,7 @@ export function Header() {
         <Link href={GUIDE_PATH}>Walk guide</Link>
         <Link href="/#faq">FAQ</Link>
       </nav>
-      <Link href="/#preview" className="nav-cta">Watch preview</Link>
+      <Link href="/#preview" className="nav-cta">See Seeyaa in motion</Link>
     </header>
   );
 }
