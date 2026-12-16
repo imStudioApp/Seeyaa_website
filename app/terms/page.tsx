@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return <InfoPage
-    eyebrow="Terms"
+    label="Terms"
     title="Terms of Use"
     intro="Please read these terms before using Seeyaa. By using the app, you agree to these terms."
     note="Last updated: December 16, 2026"

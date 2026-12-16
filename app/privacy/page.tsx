@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return <InfoPage
-    eyebrow="Privacy"
+    label="Privacy"
     title="Privacy Policy"
     intro="This policy explains how Seeyaa handles information in its iPhone app and on this website. Seeyaa does not require you to create a Seeyaa account."
     note="Last updated: December 16, 2026"
