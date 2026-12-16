@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { InfoPage } from "../_components/InfoPage";
 
 export const metadata: Metadata = {
@@ -15,23 +16,23 @@ export default function TermsPage() {
     sections={[
       {
         title: "About Seeyaa",
-        content: <p>Seeyaa is an iPhone app that presents cards for things to notice and lets you record observations in a journal. The app is currently free to use, requires no Seeyaa account and has no subscription. Seeyaa is distributed through Apple's App Store and requires iOS 18 or later.</p>,
+        content: <p>Seeyaa is an iPhone app that presents cards for things to notice and lets you record observations in a journal. The app is currently free to use, requires no Seeyaa account and has no subscription. Seeyaa is distributed through Apple’s App Store and requires iOS 18 or later.</p>,
       },
       {
         title: "Age rating",
-        content: <p>Seeyaa currently has a 4+ App Store age rating. Apple's rating describes content suitability and may vary by region. It does not replace age or consent requirements under applicable law. If you are a minor, your parent or legal guardian should review these terms and agree on your behalf where required by law.</p>,
+        content: <p>Seeyaa currently has a 4+ App Store age rating. Apple’s rating describes content suitability and may vary by region. It does not replace age or consent requirements under applicable law. If you are a minor, your parent or legal guardian should review these terms and agree on your behalf where required by law.</p>,
       },
       {
         title: "Cards, journal and iCloud",
-        content: <p>Cards and progress are stored on your device and may be available through the app's widget. If iCloud is available, Seeyaa can synchronize journal observations through your private iCloud database. Synchronization and catalog updates depend on the relevant services and network connection; they may be delayed or unavailable. Removing the app can remove local progress, and removing it does not necessarily delete information already stored in iCloud.</p>,
+        content: <p>Cards and progress are stored on your device and may be available through the app’s widget. If iCloud is available, Seeyaa can synchronize journal observations through your private iCloud database. Synchronization and catalog updates depend on the relevant services and network connection; they may be delayed or unavailable. Removing the app can remove local progress, and removing it does not necessarily delete information already stored in iCloud.</p>,
       },
       {
         title: "Your use of the app",
-        content: <p>Use Seeyaa in accordance with these terms and the laws that apply to you. You can stop using the app at any time by removing it from your device. Apple's terms also apply to your download and use of apps from the App Store.</p>,
+        content: <p>Use Seeyaa in accordance with these terms and the laws that apply to you. You can stop using the app at any time by removing it from your device. Apple’s terms also apply to your download and use of apps from the App Store.</p>,
       },
       {
         title: "Availability",
-        content: <p>We may update or change the app and its content. We do not promise that Seeyaa, its content, notifications or synchronization will always be available, uninterrupted or compatible with every device. Features that depend on third-party services are also subject to those services' availability.</p>,
+        content: <p>We may update or change the app and its content. We do not promise that Seeyaa, its content, notifications or synchronization will always be available, uninterrupted or compatible with every device. Features that depend on third-party services are also subject to those services’ availability.</p>,
       },
       {
         title: "Disclaimer and liability",
@@ -39,7 +40,7 @@ export default function TermsPage() {
       },
       {
         title: "Privacy",
-        content: <p>Our <a href="/privacy">Privacy Policy</a> explains how the app and website handle information.</p>,
+        content: <p>Our <Link href="/privacy">Privacy Policy</Link> explains how the app and website handle information.</p>,
       },
       {
         title: "Governing law",
